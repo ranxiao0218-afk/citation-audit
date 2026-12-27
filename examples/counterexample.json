@@ -1,0 +1,18 @@
+{
+  "sources": [
+    {"snippet":"系统未通过验收。"},
+    {"snippet":"修复后已通过验收。"}
+  ],
+  "history": [
+    {"added":1, "draft":{"findings":[
+      {"text":"系统已通过", "evidence":[{"source":2, "quote":"修复后已通过验收。"}]},
+      {"text":"系统通过验收", "evidence":[{"source":1, "quote":"通过验收"}]}
+    ]}},
+    {"added":1, "draft":{"findings":[
+      {"text":"修复后通过，性能提升一倍", "evidence":[
+        {"source":2, "quote":"修复后已通过验收。"},
+        {"source":2, "quote":"性能提升一倍"}
+      ]}
+    ]}}
+  ]
+}
